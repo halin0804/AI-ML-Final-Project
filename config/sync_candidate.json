@@ -1,0 +1,6 @@
+{
+  "clap_space": "image",
+  "clap_timing": "first",
+  "step_timing": "side_peak",
+  "landing_down": 0.10
+}

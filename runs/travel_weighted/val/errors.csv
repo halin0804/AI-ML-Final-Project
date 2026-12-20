@@ -1,0 +1,2 @@
+clip_id,true_label,predicted_label,confidence,correct,windows,coverage
+wz_shahar_run,Running,Walking,0.6799543499946594,0,24,0.6716417910447762

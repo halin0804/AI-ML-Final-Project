@@ -1,0 +1,34 @@
+clip_id,frame,time_sec,uncertain,note
+wz_lyova_walk,1,0.04,1,Opening heel may already touch at frame 0
+wz_lyova_walk,14,0.56,0,Heel meets pavement before sole settles
+wz_lyova_walk,27,1.08,0,Heel meets pavement before sole settles
+wz_lyova_walk,40,1.60,0,Heel meets pavement before sole settles
+wz_lyova_run,1,0.04,0,Leading shoe drops from swing at 0 and settles by 2
+wz_lyova_run,11,0.44,0,Heel meets pavement before sole settles
+wz_lyova_run,21,0.84,0,Heel meets pavement before sole settles
+wz_lyova_run,32,1.28,0,Heel meets pavement before sole settles
+wz_moshe_walk,8,0.32,0,Heel meets pavement before sole settles
+wz_moshe_walk,21,0.84,0,Heel meets pavement before sole settles
+wz_moshe_walk,34,1.36,0,Heel meets pavement before sole settles
+wz_moshe_walk,47,1.88,0,Heel meets pavement before sole settles
+wz_moshe_walk,60,2.40,0,Heel meets pavement before sole settles
+wz_moshe_walk,73,2.92,0,Heel meets pavement before sole settles
+wz_moshe_walk,90,3.60,0,Visible heel contact in replayed footage after cut
+wz_moshe_run,8,0.32,0,Heel meets pavement before sole settles
+wz_moshe_run,18,0.72,0,Heel meets pavement before sole settles
+wz_moshe_run,27,1.08,0,Heel meets pavement before sole settles
+wz_moshe_run,37,1.48,0,Heel meets pavement before sole settles
+wz_moshe_run,49,1.96,0,Visible heel contact in replayed footage after cut
+wz_shahar_walk,5,0.20,0,Heel meets pavement before sole settles
+wz_shahar_walk,19,0.76,0,Heel meets pavement before sole settles
+wz_shahar_walk,33,1.32,0,Heel meets pavement before sole settles
+wz_shahar_walk,47,1.88,0,Heel meets pavement before sole settles
+wz_shahar_walk,60,2.40,0,Heel meets pavement before sole settles
+wz_shahar_walk,74,2.96,0,Heel meets pavement before sole settles
+wz_shahar_walk,96,3.84,0,Visible heel contact in replayed footage after cut
+wz_shahar_walk,110,4.40,1,Partial heel at right edge. Sole cropped
+wz_shahar_run,6,0.24,0,Heel meets pavement before sole settles
+wz_shahar_run,17,0.68,0,Heel meets pavement before sole settles
+wz_shahar_run,28,1.12,0,Heel meets pavement before sole settles
+wz_shahar_run,38,1.52,0,Heel meets pavement before sole settles
+wz_shahar_run,49,1.96,0,Visible heel contact in replayed footage after cut

@@ -1,0 +1,112 @@
+[
+  {
+    "event_type": "step",
+    "onset_frame_0based": 5,
+    "onset_sec": 0.16666666666666666,
+    "onset_sample": 8000,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.45156580846584915,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 13,
+    "onset_sec": 0.43333333333333335,
+    "onset_sample": 20800,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.531345463427328,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 23,
+    "onset_sec": 0.7666666666666666,
+    "onset_sample": 36800,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.5313236850996734,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 37,
+    "onset_sec": 1.2333333333333334,
+    "onset_sample": 59200,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.6493523280208868,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 57,
+    "onset_sec": 1.9,
+    "onset_sample": 91200,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.464864471178003,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 71,
+    "onset_sec": 2.3666666666666667,
+    "onset_sample": 113600,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.5900088632829086,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 80,
+    "onset_sec": 2.6666666666666665,
+    "onset_sample": 128000,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.6341950752174192,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 90,
+    "onset_sec": 3.0,
+    "onset_sample": 144000,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.6148214702089233,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 97,
+    "onset_sec": 3.2333333333333334,
+    "onset_sample": 155200,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.6629459310231898,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 127,
+    "onset_sec": 4.233333333333333,
+    "onset_sample": 203200,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.5597701751474997,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 144,
+    "onset_sec": 4.8,
+    "onset_sample": 230400,
+    "offset_sec": "",
+    "action": "Running",
+    "gain": 0.535512979411477,
+    "mode": "optical_flow"
+  }
+]

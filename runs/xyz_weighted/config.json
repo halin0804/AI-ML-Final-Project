@@ -1,0 +1,695 @@
+{
+  "features": "xyz",
+  "fps": 30,
+  "length": 30,
+  "stride": 15,
+  "split_map": {
+    "wz_daria_walk": [
+      "Walking",
+      "train",
+      "wz_daria_walk"
+    ],
+    "wz_denis_walk": [
+      "Walking",
+      "train",
+      "wz_denis_walk"
+    ],
+    "wz_eli_walk": [
+      "Walking",
+      "train",
+      "wz_eli_walk"
+    ],
+    "wz_ido_walk": [
+      "Walking",
+      "train",
+      "wz_ido_walk"
+    ],
+    "wz_ira_walk": [
+      "Walking",
+      "train",
+      "wz_ira_walk"
+    ],
+    "wz_lena_walk1": [
+      "Walking",
+      "train",
+      "wz_lena_walk1"
+    ],
+    "wz_lyova_walk": [
+      "Walking",
+      "val",
+      "wz_lyova_walk"
+    ],
+    "wz_moshe_walk": [
+      "Walking",
+      "val",
+      "wz_moshe_walk"
+    ],
+    "wz_shahar_walk": [
+      "Walking",
+      "val",
+      "wz_shahar_walk"
+    ],
+    "wz_daria_run": [
+      "Running",
+      "train",
+      "wz_daria_run"
+    ],
+    "wz_denis_run": [
+      "Running",
+      "train",
+      "wz_denis_run"
+    ],
+    "wz_eli_run": [
+      "Running",
+      "train",
+      "wz_eli_run"
+    ],
+    "wz_ido_run": [
+      "Running",
+      "train",
+      "wz_ido_run"
+    ],
+    "wz_ira_run": [
+      "Running",
+      "train",
+      "wz_ira_run"
+    ],
+    "wz_lena_run1": [
+      "Running",
+      "train",
+      "wz_lena_run1"
+    ],
+    "wz_lyova_run": [
+      "Running",
+      "val",
+      "wz_lyova_run"
+    ],
+    "wz_moshe_run": [
+      "Running",
+      "val",
+      "wz_moshe_run"
+    ],
+    "wz_shahar_run": [
+      "Running",
+      "val",
+      "wz_shahar_run"
+    ],
+    "wz_daria_pjump": [
+      "Jumping",
+      "train",
+      "wz_daria_pjump"
+    ],
+    "wz_denis_pjump": [
+      "Jumping",
+      "train",
+      "wz_denis_pjump"
+    ],
+    "wz_eli_pjump": [
+      "Jumping",
+      "train",
+      "wz_eli_pjump"
+    ],
+    "wz_ido_pjump": [
+      "Jumping",
+      "train",
+      "wz_ido_pjump"
+    ],
+    "wz_ira_pjump": [
+      "Jumping",
+      "train",
+      "wz_ira_pjump"
+    ],
+    "wz_lena_pjump": [
+      "Jumping",
+      "train",
+      "wz_lena_pjump"
+    ],
+    "wz_lyova_pjump": [
+      "Jumping",
+      "val",
+      "wz_lyova_pjump"
+    ],
+    "wz_moshe_pjump": [
+      "Jumping",
+      "val",
+      "wz_moshe_pjump"
+    ],
+    "wz_shahar_pjump": [
+      "Jumping",
+      "val",
+      "wz_shahar_pjump"
+    ],
+    "wz_daria_wave2": [
+      "Arm_Swinging",
+      "train",
+      "wz_daria_wave2"
+    ],
+    "wz_denis_wave2": [
+      "Arm_Swinging",
+      "train",
+      "wz_denis_wave2"
+    ],
+    "wz_eli_wave2": [
+      "Arm_Swinging",
+      "train",
+      "wz_eli_wave2"
+    ],
+    "wz_ido_wave2": [
+      "Arm_Swinging",
+      "train",
+      "wz_ido_wave2"
+    ],
+    "wz_ira_wave2": [
+      "Arm_Swinging",
+      "train",
+      "wz_ira_wave2"
+    ],
+    "wz_lena_wave2": [
+      "Arm_Swinging",
+      "train",
+      "wz_lena_wave2"
+    ],
+    "wz_lyova_wave2": [
+      "Arm_Swinging",
+      "val",
+      "wz_lyova_wave2"
+    ],
+    "wz_moshe_wave2": [
+      "Arm_Swinging",
+      "val",
+      "wz_moshe_wave2"
+    ],
+    "wz_shahar_wave2": [
+      "Arm_Swinging",
+      "val",
+      "wz_shahar_wave2"
+    ],
+    "kth11": [
+      "Clapping",
+      "train",
+      "kth_person11_handclapping_d1"
+    ],
+    "kth12": [
+      "Clapping",
+      "train",
+      "kth_person12_handclapping_d1"
+    ],
+    "kth13": [
+      "Clapping",
+      "train",
+      "kth_person13_handclapping_d1"
+    ],
+    "kth14": [
+      "Clapping",
+      "train",
+      "kth_person14_handclapping_d1"
+    ],
+    "kth15": [
+      "Clapping",
+      "train",
+      "kth_person15_handclapping_d1"
+    ],
+    "kth16": [
+      "Clapping",
+      "train",
+      "kth_person16_handclapping_d1"
+    ],
+    "kth19": [
+      "Clapping",
+      "val",
+      "kth_person19_handclapping_d1"
+    ],
+    "kth20": [
+      "Clapping",
+      "val",
+      "kth_person20_handclapping_d1"
+    ],
+    "kth21": [
+      "Clapping",
+      "val",
+      "kth_person21_handclapping_d1"
+    ]
+  },
+  "identities": {
+    "wz_daria_walk": {
+      "video_sha256": "5119bd35f61130c49a1a10dc90aba66a7cb2c209087f636894a073e79f63e53c",
+      "pose_sha256": "7cdf2085166597fc9b9a07a2f6caf1d7f72a55292587bc1da44c8a8a37f77cab"
+    },
+    "wz_denis_walk": {
+      "video_sha256": "514b7c5ae8b3f4156a79def2afbef8af4feee1e52dbd1e2bc2ea5679a4eabf03",
+      "pose_sha256": "ad9807249c91af5ab40d7b36f5d2979df633b0e469f8aa83878e6fbd4a540e28"
+    },
+    "wz_eli_walk": {
+      "video_sha256": "51bd83bddb6b2eadc1c71759cb3e96016cb558445f25c9e89b164fb96f7ade42",
+      "pose_sha256": "6000c8c3564c1ea1497cb9a405da9015172969cee1f83153471363093401cc76"
+    },
+    "wz_ido_walk": {
+      "video_sha256": "b2b07558c29deec749ba74b4d1a18e07427de7d6814d3075b529436e8c7e64c0",
+      "pose_sha256": "c2348cd6cb248a3d4bdcc29d11ec15c4366ef2ba9ea6293e5e931f0827ec40f6"
+    },
+    "wz_ira_walk": {
+      "video_sha256": "dcb589d0825f333f7dc41a4499c5dab7968629870d38cc7cc5873559e8448bff",
+      "pose_sha256": "29ecfad3cf3df3e0d83642521e0f45d81beff1078abf6005b19cab051227be9a"
+    },
+    "wz_lena_walk1": {
+      "video_sha256": "53e288c25012657a67189ed662abbbb133f893b83f0767f7488a73d3d97e03c9",
+      "pose_sha256": "96cf27a566c7097caba4732fa7a59f02e8c478b2905227aaa4060fe48c462904"
+    },
+    "wz_lyova_walk": {
+      "video_sha256": "0105a1f48d3a14d76fff7067ecc7461078f910c33eb689c565d26a792b725855",
+      "pose_sha256": "7b3addce37974feaedb5753ceb87c83c99468a1e06aebb4c0bff7c6c46e807ce"
+    },
+    "wz_moshe_walk": {
+      "video_sha256": "6b198c23c0c0fef6570a673a3e3029314414519e7b06929c6dde53ebb4f112cf",
+      "pose_sha256": "4e108a3d829d29d9aa6c1381e1051479936be06159bda5d4bfb5b348191ff01f"
+    },
+    "wz_shahar_walk": {
+      "video_sha256": "2ce5c5ca7537c7f1c1fa4bf3b04afc59c5cfd40373e4b85e507287599893642c",
+      "pose_sha256": "bb8c148d69d749143c3e9fc3a39d34641a4d05d6eabecc5503f273d8d8e40602"
+    },
+    "wz_daria_run": {
+      "video_sha256": "d365294b9abbb5ba2bff39e61c51d0bee06d6bc87abda3dc2a1c1e40b817676a",
+      "pose_sha256": "2f159385c4f7c0e4f04f188e1de337d6267c156e500f588ec89be434cb58523b"
+    },
+    "wz_denis_run": {
+      "video_sha256": "2335f9d03e5f1486543d6ae6caa800cab9b8237486e0e962a461b4ae3a6402f8",
+      "pose_sha256": "002119e96b6a5e8b74b46c6be3ad378486ed046d2537c1a57a822960c150e4a5"
+    },
+    "wz_eli_run": {
+      "video_sha256": "28d0dadd38f02133a77c48ac807e24bc80dabedf2e8361771926372926b9f278",
+      "pose_sha256": "ac36bc6fdc591510b9476dbbe91a4c84fa6ed4521ca6a790acee07320c29cb0f"
+    },
+    "wz_ido_run": {
+      "video_sha256": "956fad9663c8efd7e42908449fa7762519d78701f5fc88cee956f9818f32eea3",
+      "pose_sha256": "098984b16f41571ebc31ea7d3c26dbd9b75ecddf3810c7284be39330d79bec04"
+    },
+    "wz_ira_run": {
+      "video_sha256": "bb8da20c01776e8f2e8b175011edeb4b11560b60ae04c158c616448ccf791ea8",
+      "pose_sha256": "339ee29d0b255f09ee2ede5556eecfbf3c0914694003210e2602d8a219b2067b"
+    },
+    "wz_lena_run1": {
+      "video_sha256": "b0294fe14ddae3d98118627dcde0779b4452606fb12ae44ecd79007922991f77",
+      "pose_sha256": "d635e58fbda81e6519d1a3aa52834922fc3aaa5026c4126e425d666d2ee6d066"
+    },
+    "wz_lyova_run": {
+      "video_sha256": "810901b70693e87899a7a520ff5bb8939e3236121bae0a3d60ea8af3eb6201c3",
+      "pose_sha256": "ad4bce9e1781709cf3e8a1e453b3b78cbda569719911713eac64833e29f4dbac"
+    },
+    "wz_moshe_run": {
+      "video_sha256": "679eac2e124c8f65f03fd489612bd79604d56e513289f622c375bed59a67467b",
+      "pose_sha256": "1bc42433a65ef1bf38ea053a5a7ed98b91c754ee1870e49152d11ac587e4cab2"
+    },
+    "wz_shahar_run": {
+      "video_sha256": "bab9b969949956b1290028028fc145e5b33aac82ba051207410cfa90e98de8b8",
+      "pose_sha256": "6562e1420dccb669091d0af537b0f5acd4e33887527ce864a66045c816cae1bc"
+    },
+    "wz_daria_pjump": {
+      "video_sha256": "6f5d05da819ad5087dae0e4e52c3b8409f2779a641ef2197c7bd331527f552b6",
+      "pose_sha256": "213c9f063e14d0a92475d4ed778f8ee4d90d7807876871c39d45d82702dd2e3d"
+    },
+    "wz_denis_pjump": {
+      "video_sha256": "c2aacf332a20af47122644012eb0829e45af9cd8a60e69083293aea1b645dc4f",
+      "pose_sha256": "39f8c04a2554a841949c64631b9198a5cb641dba99c9f52f701081ac6038a318"
+    },
+    "wz_eli_pjump": {
+      "video_sha256": "21fd9fe65dbb35909d9a9d66140df983d944eaf351246fb6d79f6164a8d130a2",
+      "pose_sha256": "b25989f26a5dd0dc1ca7fe92e0f46249761a3a6c3439b6042a2dca1b6ce2eb91"
+    },
+    "wz_ido_pjump": {
+      "video_sha256": "fdb120beb95b8b45aca30172b3cb346f03efd69691c640ab5287d06868d10468",
+      "pose_sha256": "0bbbe3041bc2d47829b529cd3ee0860409581966b79991886854c3493bac4024"
+    },
+    "wz_ira_pjump": {
+      "video_sha256": "80ae078eb4f02334ff85d5addcffab4f9d21a85105bda38fde6b119a07213c91",
+      "pose_sha256": "ac041428cf33ead0772eb1e833d6643f06bd6277db88901a0d38449e28467d3b"
+    },
+    "wz_lena_pjump": {
+      "video_sha256": "e29205cfc6664599c1b93c074c6e7d80af1e2b54a8654a9cba24e33ae2ccf5ac",
+      "pose_sha256": "699ff74a49d90960649b9f357592346e30ed463c9c2dbcec07932a85172453f4"
+    },
+    "wz_lyova_pjump": {
+      "video_sha256": "3a14f7c653579a147d91cc06f92adcd8fd54c05976ded442cc02f250f84cccd2",
+      "pose_sha256": "72f0b0ce54b69718d1354e80b1efb661de781646d230c466936db7bcc3fe5eb8"
+    },
+    "wz_moshe_pjump": {
+      "video_sha256": "9582580382177d189ee827bc70d33e56643a0d215a0953c1a610598b2cea3335",
+      "pose_sha256": "1522260f632854089494866144232d84b918b0ffbb5c7e69719f01bb7fb7904a"
+    },
+    "wz_shahar_pjump": {
+      "video_sha256": "6c10772a7eeaa901a625268be67597839bf315bd2df9994246edc862918233ea",
+      "pose_sha256": "9a49703688102eae1ade9660acb92c5336ae0d2db7c7eb358338f25d171dff26"
+    },
+    "wz_daria_wave2": {
+      "video_sha256": "f7bc75c448ce98e778222c681da9607cb2379f89822f1bf961310d091320c353",
+      "pose_sha256": "67ef5c6d4cce106fe86e6446d3a30376e565c2004f403da0764eaf5c2dc25435"
+    },
+    "wz_denis_wave2": {
+      "video_sha256": "fd07361d4e45d4c24afa004d2aeeaad466dfecd9c19b42d9f74ed71cfa322e81",
+      "pose_sha256": "99747f5eae1bd0859eb2013e9379ceee40a97674ffe7dcd7fbec737f50041a1a"
+    },
+    "wz_eli_wave2": {
+      "video_sha256": "5c66c2140a233bf37a25ca6df47806156d61252d2df6d8c5d832df92c9399364",
+      "pose_sha256": "9cb768fa043dc313de3bb4a84936893213e8ce3483a7a2b39ad46eab16bba21d"
+    },
+    "wz_ido_wave2": {
+      "video_sha256": "b18857b8f91703ac9cb0607e20920ef88862da7141d4fd19f1cfa69b3b4a0402",
+      "pose_sha256": "40242fb405d1f600362448d02c9e1403f1d811e0f3f108bda88f0cd92f2dc5e0"
+    },
+    "wz_ira_wave2": {
+      "video_sha256": "9c27a2e6a7f1fc8bb3adc2f157628fac9cbfd4a408448e5783b106b3a75fb1f8",
+      "pose_sha256": "62e58b4b38d82465515e872f525472eb4e2ef98a8fa72856ae11bec6c8fe13a0"
+    },
+    "wz_lena_wave2": {
+      "video_sha256": "f04b6ee9ecafb7c379007520ab26839f2f5aa67c39f79f52e2b9f767d4c06527",
+      "pose_sha256": "18dfeaa387cb2743b43a5b9a666fba3ac40327a6e8f69429cdf1a0d693cab94d"
+    },
+    "wz_lyova_wave2": {
+      "video_sha256": "e2761e89be55740f1c065e097eed817859566a36fa960955d4c768f5c91ac8ec",
+      "pose_sha256": "062bcd8aeb4db55de4a4f1402675d308b60a28270d16e53494020898b451c126"
+    },
+    "wz_moshe_wave2": {
+      "video_sha256": "3a1e402a6c90df38ea1422c1a5a3b8c195aa0394524c2941f4582968e627ce74",
+      "pose_sha256": "740739d1f13e27ffc97f3b514c3efb9bc68034773c0861ed96cf4264194bc5d1"
+    },
+    "wz_shahar_wave2": {
+      "video_sha256": "45e2d55edd54789f3de0a733468859c28d5035fb6de92283821e2f22135130d2",
+      "pose_sha256": "9fdd0e135195821ba1e46eec26fe9044b3fa17bd9de2f987b935a1962835fbab"
+    },
+    "kth11": {
+      "video_sha256": "c9dde68185da93dce22dac4dc1c051e1dc848407620d7062004819b0c22dc001",
+      "pose_sha256": "6a2928208d80b0a4ff0392bfcc86759360a1d8416b229211f98e93eeb756d0fa"
+    },
+    "kth12": {
+      "video_sha256": "b3421af622eabd7eee8e016a58acc04ff34d6731b9a347a7d7bd65cc8a951986",
+      "pose_sha256": "86ef7a584c42f04923683b47a07bbebd4263c7876c7da0ddac0f62a18d1bedad"
+    },
+    "kth13": {
+      "video_sha256": "20b1c85843318a315bb882fba5ada7395515794884eecec18fc1df608b7137dc",
+      "pose_sha256": "a6bb2e9c0b30cbb174ca2441ca6ed9efcf1b47b71fc91ff31a7b130fa7aa529f"
+    },
+    "kth14": {
+      "video_sha256": "ebc4b474d20313c820190f06c0551f5872317656884fad3efc00c08b4adc1f32",
+      "pose_sha256": "6758424a2a91c22e008c22d5209f5306d386bac5ca813c5ac3f888f702b64304"
+    },
+    "kth15": {
+      "video_sha256": "dc7f41d653aba707682f5baa12b4e752ddd8845172bf719c77959d8a3b7e4f39",
+      "pose_sha256": "1068aaa6ba7836b2ee24f218c58e3931d622ef1f3bb3c93a6966af074c3610e7"
+    },
+    "kth16": {
+      "video_sha256": "fe0b8c36cf2854202d1ecadad3d3418155ed99f7e6c72021f9af65b3f60ae93d",
+      "pose_sha256": "67542ecad91b8c6b5a08256f82857d5a3172a72ebfb72cb48bb44f09f0b4ad9d"
+    },
+    "kth19": {
+      "video_sha256": "75023c9653654ce8de412c378aa828657ebe317fa5c156ec8679b443c306b87a",
+      "pose_sha256": "1220e4e4cbd38599aa27d9ed1186887a092bd5ff53b5d3b534c9cab215855a02"
+    },
+    "kth20": {
+      "video_sha256": "990b462d3d62b5b3e606ad2385eb44d6444943f0bd5644aec7bc9faedbb3718c",
+      "pose_sha256": "5cbe2e0d517555c47ad31f1d8d86a8a35cf2210f04b3a7e81ded752eba9533eb"
+    },
+    "kth21": {
+      "video_sha256": "9b50911dcbdc145c6664a80967db20325a7bead792ad75df7a179abd7d2111f0",
+      "pose_sha256": "c4faa87a91ea88aa6e9b1d5d75fc14ed9758b521317f47261a6977296e807375"
+    }
+  },
+  "feature_hashes": {
+    "wz_daria_walk": "e678a35e011e9e9e32dff24ea9072de147f552ff27d79d03819e148af37057dc",
+    "wz_denis_walk": "0f69df008c555d4c87914c98087b5e15d4427cd0a25b4f782d901aae1238cb4a",
+    "wz_eli_walk": "27a833881e111e5c06c13a79cbe602d519478f07bcfbc1dcf9cee180b2d23ef0",
+    "wz_ido_walk": "7c015c7adc7c88923d9c8f96d3ab5117b1fbc5c444168837d1dc8c995a6b9f90",
+    "wz_ira_walk": "f1abcb81b5e5d734a02102808726d88f9622ff456aa78605a64c4e3811114836",
+    "wz_lena_walk1": "6d3d71503010546cbc348c86126cd23b46272b8c809dd81f67d81be8979f342d",
+    "wz_lyova_walk": "2779ce739de43755cca8d1dbb889b53185a3971e9e0436847fd63d8c5e9febd0",
+    "wz_moshe_walk": "03a4da0aaa0326d0a38385ed841f5a3520095dbdc66a2eebde02ce84b878d9b8",
+    "wz_shahar_walk": "f19fba2dc040018baa5e873d9a26a267a37ebe67756484c9797a5775a098d4b1",
+    "wz_daria_run": "facc6450a78a3d74ceb71504c1fadba919aaa4323b9f133fe965d984cd38b74f",
+    "wz_denis_run": "520aa65dc38d06c8b63c74942e876c8327abb87869593127389b5bf5076461e8",
+    "wz_eli_run": "c189b2b1ff79f7d490d31adbcfd1f348acccbcbe3c8a6a9f25499eb6005ed52c",
+    "wz_ido_run": "799ce1943de76631447113db1b2b974809318c24113bde8504d9d21e43f84078",
+    "wz_ira_run": "b9427f7eb21bf352628dabbd469b9cdac4113b8ae7913b9c9578558f33f1d383",
+    "wz_lena_run1": "394a11ada9c848957ba071dd3ef556d02827303e45b242266d67da3695e8aba5",
+    "wz_lyova_run": "2f3ef6e994a7eea1aa6e5756b4c21f5da02313dcc55dc73f2b918a084f3b13ce",
+    "wz_moshe_run": "b71caa4b71d27af407160145123e75c02796e8d22f429b9143116b5abc8d24c4",
+    "wz_shahar_run": "38898baab8840fb4303424d04b7db23f0478ee2e953e160eee865b0886a7f879",
+    "wz_daria_pjump": "1b77419bf863f29546f070573f953de6a1d6a2f2846916e4696fdd588200609e",
+    "wz_denis_pjump": "5878b1cc45308667dbd8367ea030096677d02a6cdf2b95bde74edfa9ca9d806f",
+    "wz_eli_pjump": "6c6d0ac2bbc6404e176542010154b1fef5996eea85295ed9351e19cf4bfb52b8",
+    "wz_ido_pjump": "e560e0f7123a848903f70f06185b4069dc63f4ab7cbce42e5ac0942a130ed8b2",
+    "wz_ira_pjump": "1543e0cd89128a32c361bb574f878f698ae109ac1f7acb2aa3f64070ddbfcead",
+    "wz_lena_pjump": "8e8f323f6a2364748f0dd9f2a1ec8be3dd67d96b00fc5ae24ddda8b531b01540",
+    "wz_lyova_pjump": "2fbdc89fbaeef02d7abd2c4e52eb9e7b0b8b5689ff2ee170f7ff366cf6ed4970",
+    "wz_moshe_pjump": "a32083b009eef1a69ee1b05ef3fd6dc88573012126d52a414da19835622a7bd8",
+    "wz_shahar_pjump": "6e56f22282ee4513ae32578dc45fb35d5bc539dd67ef645bf67e6b0bb6ab5fa7",
+    "wz_daria_wave2": "d9ac8a3e83cdea8660f2222292bf888497796d264aec58312a0b8be950697f74",
+    "wz_denis_wave2": "2d4f3eb1bcdfc61824d8806b735ab2988d57c0221c4c0a29021feffa1a91f9d1",
+    "wz_eli_wave2": "5700951a3d9d87a51125aad351a50b9fc5e5faa1979e47af6fbb3f54f5575d5b",
+    "wz_ido_wave2": "5febc846f20a2bb59b8b18673e6797b4ee13a1d84543697a06e704af3bc9256c",
+    "wz_ira_wave2": "28591fe47f0d686f17667354df65d6d3d3d72d3d2d8ea01bc5862be9f6e0e710",
+    "wz_lena_wave2": "8bdf9d6015a01f6805a0e8e6121897790a5550d193c3d6a6c2613f42a7354571",
+    "wz_lyova_wave2": "477d664de59581f8a39957ea1f232eee6f0044f4a5444c68b4351ee6d07e94c1",
+    "wz_moshe_wave2": "48b19b1ff69262764602e8cdb22c95c2ed4a90ef23f96ccb700fa1a74cce64e0",
+    "wz_shahar_wave2": "9d3a4587e1277c62734e516696b5a60099f29c78bbfc21edf8aded3641dce7dd",
+    "kth11": "17d9f90a0213424442014111dcabf72ded504b11a153981d9c5fdeb614bd8a57",
+    "kth12": "3d75c4890e057e99a35f27cdc49af4fc82c677322ac3d606985e349036cafbac",
+    "kth13": "9db7e12ffd9700f8679fdb4206ed8ae8e18b084cb409bc5a7c1c91f6f6a3cd1d",
+    "kth14": "6b947b630fa59c5b9d51f4000a265f2bf4c8ea8838195a78bdaec5cf6761ae6d",
+    "kth15": "b44d89bdb81666d0f39ab433cd4632782f6edef5e22f3a1c0cff9189943fad74",
+    "kth16": "3b523e83b9561dea0665f5483c2640cb53fe441361178721d48d35c58fdddc23",
+    "kth19": "d9932180993be10cefa8c3af1709c013b7d2173f2ba2bbf40ccd0c09521d32c6",
+    "kth20": "1221484f8ce3b869944f07b620e037624cc8a1820329a58287cf43304703e6d6",
+    "kth21": "dd5634d5cc0adbbe5da5fbf614f977f5b039050673c6c511c4462e7efa7c701e"
+  },
+  "run": "xyz_weighted",
+  "labels": [
+    "Walking",
+    "Running",
+    "Jumping",
+    "Clapping",
+    "Arm_Swinging"
+  ],
+  "model": "mlp",
+  "dim": 99,
+  "parameters": 388869,
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 30,
+  "lr": 0.001,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "device": "cpu",
+  "torch_version": "2.15.0",
+  "train_windows": 125,
+  "val_windows": 61,
+  "mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scale": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "class_weights": [
+    0.8620689511299133,
+    2.2727272510528564,
+    1.388888955116272,
+    0.6410256624221802,
+    0.8928571343421936
+  ],
+  "reduction": "fixed_batch_mean",
+  "best_epoch": 3,
+  "best_val_window_acc": 0.9672131147540983
+}

@@ -1,0 +1,11 @@
+{
+  "selected": "mlp_acceleration",
+  "horizon_sec": 0.1,
+  "tolerance_sec": 0.04,
+  "seed": 42,
+  "epochs": 30,
+  "torch": "2.15.0",
+  "labels_sha256": "3aa80dae56fd5efe0f300fb455c3ad3bbe76a4a439f2891191b8f7a1ed2e7b29",
+  "windows_sha256": "f7534cef13dd8a22659cea903745748f01190b1db765db56c6251d59adc57c6d",
+  "criterion": "training subject OOF micro event F1"
+}

@@ -1,0 +1,114 @@
+{
+  "tolerance_ms": 66.66666666666667,
+  "excluded_types": [],
+  "per_type": {
+    "clap": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 6,
+      "duplicate_candidates": 0,
+      "precision": 1.0,
+      "recall": 0.5384615384615384,
+      "f1": 0.7,
+      "mae_ms": 28.57142857142874,
+      "median_abs_ms": 33.333333333333435,
+      "bias_ms": -28.57142857142874,
+      "pairs": [
+        {
+          "ref_sec": 0.8666666666666667,
+          "pred_sec": 0.8333333333333334,
+          "error_ms": -33.33333333333333
+        },
+        {
+          "ref_sec": 1.3666666666666667,
+          "pred_sec": 1.3333333333333333,
+          "error_ms": -33.333333333333435
+        },
+        {
+          "ref_sec": 1.8666666666666667,
+          "pred_sec": 1.8333333333333333,
+          "error_ms": -33.333333333333435
+        },
+        {
+          "ref_sec": 2.8333333333333335,
+          "pred_sec": 2.8,
+          "error_ms": -33.333333333333655
+        },
+        {
+          "ref_sec": 3.3000000000000003,
+          "pred_sec": 3.3,
+          "error_ms": -4.440892098500626e-13
+        },
+        {
+          "ref_sec": 3.8333333333333335,
+          "pred_sec": 3.8,
+          "error_ms": -33.333333333333655
+        },
+        {
+          "ref_sec": 6.166666666666667,
+          "pred_sec": 6.133333333333334,
+          "error_ms": -33.333333333333215
+        }
+      ]
+    },
+    "step_left": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "duplicate_candidates": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "mae_ms": null,
+      "median_abs_ms": null,
+      "bias_ms": null,
+      "pairs": []
+    },
+    "step_right": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "duplicate_candidates": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "mae_ms": null,
+      "median_abs_ms": null,
+      "bias_ms": null,
+      "pairs": []
+    },
+    "landing": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "duplicate_candidates": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "mae_ms": null,
+      "median_abs_ms": null,
+      "bias_ms": null,
+      "pairs": []
+    }
+  },
+  "impacts": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 6,
+    "duplicate_candidates": 0,
+    "precision": 1.0,
+    "recall": 0.5384615384615384,
+    "f1": 0.7,
+    "mae_ms": 28.57142857142874,
+    "median_abs_ms": 33.333333333333435,
+    "bias_ms": -28.57142857142874
+  },
+  "rustle": {
+    "intersection_sec": 0.0,
+    "union_sec": 1.7,
+    "iou": 0.0
+  },
+  "clip_id": "T03",
+  "timing": "scheduled_wav",
+  "pilot_action": null
+}

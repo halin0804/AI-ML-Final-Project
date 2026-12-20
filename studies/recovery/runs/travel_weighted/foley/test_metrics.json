@@ -1,0 +1,28 @@
+{
+  "annotated_clips": 3,
+  "impacts": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 11,
+    "duplicate_candidates": 0,
+    "precision": 1.0,
+    "recall": 0.3888888888888889,
+    "f1": 0.56,
+    "mae_ms": 28.57142857142874,
+    "median_abs_ms": 33.333333333333435,
+    "bias_ms": -28.57142857142874
+  },
+  "rustle": {
+    "iou": 0.0,
+    "union_sec": 8.1,
+    "intersection_sec": 0.0
+  },
+  "split": "test",
+  "timing": "scheduled_wav",
+  "skipped_clips": [
+    "T01",
+    "T02"
+  ],
+  "tolerance_ms": 66.66666666666667,
+  "exclusions": {}
+}

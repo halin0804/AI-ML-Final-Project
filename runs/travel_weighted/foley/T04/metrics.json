@@ -1,0 +1,78 @@
+{
+  "tolerance_ms": 66.66666666666667,
+  "excluded_types": [],
+  "per_type": {
+    "clap": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "duplicate_candidates": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "mae_ms": null,
+      "median_abs_ms": null,
+      "bias_ms": null,
+      "pairs": []
+    },
+    "step_left": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "duplicate_candidates": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "mae_ms": null,
+      "median_abs_ms": null,
+      "bias_ms": null,
+      "pairs": []
+    },
+    "step_right": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "duplicate_candidates": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "mae_ms": null,
+      "median_abs_ms": null,
+      "bias_ms": null,
+      "pairs": []
+    },
+    "landing": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "duplicate_candidates": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mae_ms": null,
+      "median_abs_ms": null,
+      "bias_ms": null,
+      "pairs": []
+    }
+  },
+  "impacts": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 5,
+    "duplicate_candidates": 0,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "mae_ms": null,
+    "median_abs_ms": null,
+    "bias_ms": null
+  },
+  "rustle": {
+    "intersection_sec": 0.0,
+    "union_sec": 0.0,
+    "iou": null
+  },
+  "clip_id": "T04",
+  "timing": "scheduled_wav",
+  "pilot_action": null
+}

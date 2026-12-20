@@ -1,0 +1,7 @@
+# Running contacts on six training clips
+
+An AI reviewer inspected the lower body and pavement in all 303 decoded frames of the six Weizmann training clips, then enlarged each likely strike with neighboring frames. The review used no poses, detections, predictions or prior labels for these clips. Each row marks the first visible contact of either swinging shoe. The reviewer checked for a closing gap between shoe and pavement or shadow and subsequent support. Shoes already in support at the opening and fully offscreen strikes were skipped. In Daria and Lena a gap was visible at frame 0 before the leading shoe reached the ground at frame 1.
+
+OpenCV frame counts agreed with ffprobe. Every decoded presentation timestamp equaled the zero-based frame number divided by 25. The 180 × 144 images, motion blur and shadows limit precision. Allow for a frame or more of uncertainty even on unflagged contacts. These provisional visual proxies have no human, microphone or sensor validation.
+
+Apply the inclusive windows to both candidate events and references, then omit rows flagged 1. The cut at frame 49 in Eli repeats the approach to the left edge. The cut at frame 28 in Lena repeats an earlier stride and leads into an exit with a cropped possible strike at frame 44. The other four clips have continuous coverage. The windows retain 25 contacts from 28 rows. Two replayed contacts and the cropped candidate fall outside the windows. Use these training clips for development only.

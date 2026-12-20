@@ -1,0 +1,6 @@
+clip,frames,poses,pose_pct,wrists_both,heels_toes_all,hip_pair,interpolated_joints,valid_grid,longest_grid_run,windows,frames_covered,first_covered_sec,last_covered_sec
+T01,360,315,87.5,0,0,76,268,301,50,29,87,4.4667,7.3667
+T02,196,184,93.88,0,0,162,116,184,45,17,75,1.8333,5.2
+T03,229,227,99.13,205,0,227,61,227,100,140,227,0.0,7.6
+T04,226,162,71.68,0,0,162,290,162,21,0,0,,
+T05,212,187,88.21,50,0,170,131,187,74,64,151,0.4,7.0333

@@ -1,0 +1,10 @@
+{
+  "study": "exploratory, provisional AI visual references",
+  "time": "scheduled WAV",
+  "tolerance_ms": 66.66666666666667,
+  "model": "travel_weighted",
+  "classifier_track": "always smoothed",
+  "step_scoring": "windowed, side pooled",
+  "training_claps": "action provided",
+  "weights_sha256": "3d2c455301d1dee2b4fdc671285e1200118bdcd502b5be15aae35fd8102f1a13"
+}

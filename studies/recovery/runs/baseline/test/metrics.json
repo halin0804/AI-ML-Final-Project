@@ -1,0 +1,98 @@
+{
+  "unit": "clip",
+  "n_clips": 5,
+  "accuracy": 0.4,
+  "macro_f1": 0.3,
+  "per_class": {
+    "Walking": {
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "Running": {
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Jumping": {
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "Clapping": {
+      "support": 1,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    "Arm_Swinging": {
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "true_labels": [
+    "Walking",
+    "Running",
+    "Jumping",
+    "Clapping",
+    "Arm_Swinging"
+  ],
+  "predicted_labels": [
+    "Walking",
+    "Running",
+    "Jumping",
+    "Clapping",
+    "Arm_Swinging",
+    "Unclassified"
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "split": "test",
+  "run": "baseline",
+  "model_signature": "d5a3c66ee650872577a0456022d0ac0cdd830a58745fd3dfbe662c3e13f8c941"
+}

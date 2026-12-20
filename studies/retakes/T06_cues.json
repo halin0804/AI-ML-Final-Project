@@ -1,0 +1,112 @@
+[
+  {
+    "event_type": "step",
+    "onset_frame_0based": 8,
+    "onset_sec": 0.26666666666666666,
+    "onset_sample": 12800,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.6648183506572217,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 25,
+    "onset_sec": 0.8333333333333334,
+    "onset_sample": 40000,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.5750975042194151,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 43,
+    "onset_sec": 1.4333333333333333,
+    "onset_sample": 68800,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.8230347054983216,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 60,
+    "onset_sec": 2.0,
+    "onset_sample": 96000,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.6157991554941222,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 74,
+    "onset_sec": 2.466666666666667,
+    "onset_sample": 118400,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.6824296566657246,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 111,
+    "onset_sec": 3.6999999999999997,
+    "onset_sample": 177600,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.6731012657385671,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 129,
+    "onset_sec": 4.3,
+    "onset_sample": 206400,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.7402483151801365,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 145,
+    "onset_sec": 4.833333333333333,
+    "onset_sample": 232000,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.6941699178060274,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 160,
+    "onset_sec": 5.333333333333333,
+    "onset_sample": 256000,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.7917922662108016,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 176,
+    "onset_sec": 5.866666666666666,
+    "onset_sample": 281600,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.5707408324493327,
+    "mode": "optical_flow"
+  },
+  {
+    "event_type": "step",
+    "onset_frame_0based": 191,
+    "onset_sec": 6.366666666666666,
+    "onset_sample": 305600,
+    "offset_sec": "",
+    "action": "Walking",
+    "gain": 0.5239221595391084,
+    "mode": "optical_flow"
+  }
+]

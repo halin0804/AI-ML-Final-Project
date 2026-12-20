@@ -1,0 +1,744 @@
+{
+  "comparisons": {
+    "A": {
+      "method": "Normalized correlation with known pre-encode PCM. Positive lag means later.",
+      "limits": "Scheduled impact transfer diagnostic only. No blind detection or rustle timing.",
+      "sample_rate": 48000,
+      "decoded_samples": 3913728,
+      "search_ms": 120.0,
+      "template_ms": 40.0,
+      "min_correlation": 0.65,
+      "min_margin": 0.04,
+      "tolerance_ms": 66.66666666666667,
+      "clips": [
+        {
+          "clip_id": "T03",
+          "start_sample": 0,
+          "alignment": {
+            "shift_samples": 0,
+            "shift_ms": 0.0,
+            "correlation": 0.995619762710122,
+            "margin": 0.9494163134025994,
+            "status": "matched"
+          },
+          "events": [
+            {
+              "event_type": "clap",
+              "scheduled_sec": 0.8333333333333334,
+              "aligned_onset_sec": 0.8333333333333334,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9997358018389214,
+              "margin": 0.8647528589731308,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 1.3333333333333333,
+              "aligned_onset_sec": 1.3333333333333333,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9982433334812757,
+              "margin": 0.818604238897591,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 1.8333333333333333,
+              "aligned_onset_sec": 1.8333333333333333,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9998393507797355,
+              "margin": 0.862738252744726,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 2.8,
+              "aligned_onset_sec": 2.8,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9994386836748581,
+              "margin": 0.8482378099366716,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 3.3,
+              "aligned_onset_sec": 3.3,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9996436198826125,
+              "margin": 0.868526821467246,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 3.8,
+              "aligned_onset_sec": 3.8,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9997386640103374,
+              "margin": 0.8658286063702523,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 6.133333333333334,
+              "aligned_onset_sec": 6.133333333333334,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9724107523839732,
+              "margin": 0.8084437271746003,
+              "status": "matched"
+            }
+          ],
+          "reference_metrics": {
+            "tolerance_ms": 66.66666666666667,
+            "excluded_types": [],
+            "per_type": {
+              "clap": {
+                "tp": 7,
+                "fp": 0,
+                "fn": 6,
+                "duplicate_candidates": 0,
+                "precision": 1.0,
+                "recall": 0.5384615384615384,
+                "f1": 0.7,
+                "mae_ms": 28.57142857142874,
+                "median_abs_ms": 33.333333333333435,
+                "bias_ms": -28.57142857142874,
+                "pairs": [
+                  {
+                    "ref_sec": 0.8666666666666667,
+                    "pred_sec": 0.8333333333333334,
+                    "error_ms": -33.33333333333333
+                  },
+                  {
+                    "ref_sec": 1.3666666666666667,
+                    "pred_sec": 1.3333333333333333,
+                    "error_ms": -33.333333333333435
+                  },
+                  {
+                    "ref_sec": 1.8666666666666667,
+                    "pred_sec": 1.8333333333333333,
+                    "error_ms": -33.333333333333435
+                  },
+                  {
+                    "ref_sec": 2.8333333333333335,
+                    "pred_sec": 2.8,
+                    "error_ms": -33.333333333333655
+                  },
+                  {
+                    "ref_sec": 3.3000000000000003,
+                    "pred_sec": 3.3,
+                    "error_ms": -4.440892098500626e-13
+                  },
+                  {
+                    "ref_sec": 3.8333333333333335,
+                    "pred_sec": 3.8,
+                    "error_ms": -33.333333333333655
+                  },
+                  {
+                    "ref_sec": 6.166666666666667,
+                    "pred_sec": 6.133333333333334,
+                    "error_ms": -33.333333333333215
+                  }
+                ]
+              },
+              "step_left": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "step_right": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "landing": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              }
+            },
+            "impacts": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 6,
+              "duplicate_candidates": 0,
+              "precision": 1.0,
+              "recall": 0.5384615384615384,
+              "f1": 0.7,
+              "mae_ms": 28.57142857142874,
+              "median_abs_ms": 33.333333333333435,
+              "bias_ms": -28.57142857142874
+            }
+          },
+          "has_impact_reference": true
+        },
+        {
+          "clip_id": "T01",
+          "start_sample": 732800,
+          "alignment": {
+            "shift_samples": null,
+            "shift_ms": null,
+            "correlation": null,
+            "margin": null,
+            "status": "insufficient_reference"
+          },
+          "events": [],
+          "reference_metrics": null,
+          "has_impact_reference": false
+        },
+        {
+          "clip_id": "T02",
+          "start_sample": 1884800,
+          "alignment": {
+            "shift_samples": null,
+            "shift_ms": null,
+            "correlation": null,
+            "margin": null,
+            "status": "insufficient_reference"
+          },
+          "events": [],
+          "reference_metrics": null,
+          "has_impact_reference": false
+        },
+        {
+          "clip_id": "T05",
+          "start_sample": 2512000,
+          "alignment": {
+            "shift_samples": null,
+            "shift_ms": null,
+            "correlation": null,
+            "margin": null,
+            "status": "insufficient_reference"
+          },
+          "events": [],
+          "reference_metrics": null,
+          "has_impact_reference": false
+        },
+        {
+          "clip_id": "T04",
+          "start_sample": 3190400,
+          "alignment": {
+            "shift_samples": null,
+            "shift_ms": null,
+            "correlation": null,
+            "margin": null,
+            "status": "insufficient_reference"
+          },
+          "events": [],
+          "reference_metrics": {
+            "tolerance_ms": 66.66666666666667,
+            "excluded_types": [],
+            "per_type": {
+              "clap": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "step_left": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "step_right": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "landing": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 5,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": 0.0,
+                "f1": 0.0,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              }
+            },
+            "impacts": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 5,
+              "duplicate_candidates": 0,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "mae_ms": null,
+              "median_abs_ms": null,
+              "bias_ms": null
+            }
+          },
+          "has_impact_reference": true
+        }
+      ],
+      "summary": {
+        "scheduled_impacts": 7,
+        "verified_impacts": 7,
+        "median_shift_ms": 0.0,
+        "max_abs_shift_ms": 0.0,
+        "annotated_clips": 2,
+        "impacts": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 11,
+          "duplicate_candidates": 0,
+          "precision": 1.0,
+          "recall": 0.3888888888888889,
+          "f1": 0.56,
+          "mae_ms": 28.57142857142874,
+          "median_abs_ms": 33.333333333333435,
+          "bias_ms": -28.57142857142874
+        },
+        "withheld_clips": []
+      }
+    },
+    "B": {
+      "method": "Normalized correlation with known pre-encode PCM. Positive lag means later.",
+      "limits": "Scheduled impact transfer diagnostic only. No blind detection or rustle timing.",
+      "sample_rate": 48000,
+      "decoded_samples": 3913728,
+      "search_ms": 120.0,
+      "template_ms": 40.0,
+      "min_correlation": 0.65,
+      "min_margin": 0.04,
+      "tolerance_ms": 66.66666666666667,
+      "clips": [
+        {
+          "clip_id": "T03",
+          "start_sample": 366400,
+          "alignment": {
+            "shift_samples": 0,
+            "shift_ms": 0.0,
+            "correlation": 0.9991131833768896,
+            "margin": 0.9496402945103137,
+            "status": "matched"
+          },
+          "events": [
+            {
+              "event_type": "clap",
+              "scheduled_sec": 0.8333333333333334,
+              "aligned_onset_sec": 0.8333333333333334,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9997552426188144,
+              "margin": 0.8652325724693273,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 1.3333333333333333,
+              "aligned_onset_sec": 1.3333333333333333,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9994295213911781,
+              "margin": 0.8383715794417518,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 1.8333333333333333,
+              "aligned_onset_sec": 1.8333333333333333,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9996849190754606,
+              "margin": 0.8307530413922707,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 2.8,
+              "aligned_onset_sec": 2.8,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9997486883032234,
+              "margin": 0.8428810629845812,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 3.3,
+              "aligned_onset_sec": 3.3,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9924444471427888,
+              "margin": 0.8517172574698146,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 3.8,
+              "aligned_onset_sec": 3.8,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9998011084927163,
+              "margin": 0.8657975782866361,
+              "status": "matched"
+            },
+            {
+              "event_type": "clap",
+              "scheduled_sec": 6.133333333333334,
+              "aligned_onset_sec": 6.133333333333334,
+              "shift_samples": 0,
+              "shift_ms": 0.0,
+              "correlation": 0.9996963049874162,
+              "margin": 0.8325935150869259,
+              "status": "matched"
+            }
+          ],
+          "reference_metrics": {
+            "tolerance_ms": 66.66666666666667,
+            "excluded_types": [],
+            "per_type": {
+              "clap": {
+                "tp": 7,
+                "fp": 0,
+                "fn": 6,
+                "duplicate_candidates": 0,
+                "precision": 1.0,
+                "recall": 0.5384615384615384,
+                "f1": 0.7,
+                "mae_ms": 28.57142857142874,
+                "median_abs_ms": 33.333333333333435,
+                "bias_ms": -28.57142857142874,
+                "pairs": [
+                  {
+                    "ref_sec": 0.8666666666666667,
+                    "pred_sec": 0.8333333333333334,
+                    "error_ms": -33.33333333333333
+                  },
+                  {
+                    "ref_sec": 1.3666666666666667,
+                    "pred_sec": 1.3333333333333333,
+                    "error_ms": -33.333333333333435
+                  },
+                  {
+                    "ref_sec": 1.8666666666666667,
+                    "pred_sec": 1.8333333333333333,
+                    "error_ms": -33.333333333333435
+                  },
+                  {
+                    "ref_sec": 2.8333333333333335,
+                    "pred_sec": 2.8,
+                    "error_ms": -33.333333333333655
+                  },
+                  {
+                    "ref_sec": 3.3000000000000003,
+                    "pred_sec": 3.3,
+                    "error_ms": -4.440892098500626e-13
+                  },
+                  {
+                    "ref_sec": 3.8333333333333335,
+                    "pred_sec": 3.8,
+                    "error_ms": -33.333333333333655
+                  },
+                  {
+                    "ref_sec": 6.166666666666667,
+                    "pred_sec": 6.133333333333334,
+                    "error_ms": -33.333333333333215
+                  }
+                ]
+              },
+              "step_left": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "step_right": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "landing": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              }
+            },
+            "impacts": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 6,
+              "duplicate_candidates": 0,
+              "precision": 1.0,
+              "recall": 0.5384615384615384,
+              "f1": 0.7,
+              "mae_ms": 28.57142857142874,
+              "median_abs_ms": 33.333333333333435,
+              "bias_ms": -28.57142857142874
+            }
+          },
+          "has_impact_reference": true
+        },
+        {
+          "clip_id": "T01",
+          "start_sample": 1308800,
+          "alignment": {
+            "shift_samples": null,
+            "shift_ms": null,
+            "correlation": null,
+            "margin": null,
+            "status": "insufficient_reference"
+          },
+          "events": [],
+          "reference_metrics": null,
+          "has_impact_reference": false
+        },
+        {
+          "clip_id": "T02",
+          "start_sample": 2198400,
+          "alignment": {
+            "shift_samples": null,
+            "shift_ms": null,
+            "correlation": null,
+            "margin": null,
+            "status": "insufficient_reference"
+          },
+          "events": [],
+          "reference_metrics": null,
+          "has_impact_reference": false
+        },
+        {
+          "clip_id": "T05",
+          "start_sample": 2851200,
+          "alignment": {
+            "shift_samples": null,
+            "shift_ms": null,
+            "correlation": null,
+            "margin": null,
+            "status": "insufficient_reference"
+          },
+          "events": [],
+          "reference_metrics": null,
+          "has_impact_reference": false
+        },
+        {
+          "clip_id": "T04",
+          "start_sample": 3552000,
+          "alignment": {
+            "shift_samples": null,
+            "shift_ms": null,
+            "correlation": null,
+            "margin": null,
+            "status": "insufficient_reference"
+          },
+          "events": [],
+          "reference_metrics": {
+            "tolerance_ms": 66.66666666666667,
+            "excluded_types": [],
+            "per_type": {
+              "clap": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "step_left": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "step_right": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": null,
+                "f1": null,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              },
+              "landing": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 5,
+                "duplicate_candidates": 0,
+                "precision": null,
+                "recall": 0.0,
+                "f1": 0.0,
+                "mae_ms": null,
+                "median_abs_ms": null,
+                "bias_ms": null,
+                "pairs": []
+              }
+            },
+            "impacts": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 5,
+              "duplicate_candidates": 0,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "mae_ms": null,
+              "median_abs_ms": null,
+              "bias_ms": null
+            }
+          },
+          "has_impact_reference": true
+        }
+      ],
+      "summary": {
+        "scheduled_impacts": 7,
+        "verified_impacts": 7,
+        "median_shift_ms": 0.0,
+        "max_abs_shift_ms": 0.0,
+        "annotated_clips": 2,
+        "impacts": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 11,
+          "duplicate_candidates": 0,
+          "precision": 1.0,
+          "recall": 0.3888888888888889,
+          "f1": 0.56,
+          "mae_ms": 28.57142857142874,
+          "median_abs_ms": 33.333333333333435,
+          "bias_ms": -28.57142857142874
+        },
+        "withheld_clips": []
+      }
+    }
+  },
+  "summary": {
+    "A": {
+      "scheduled_impacts": 7,
+      "verified_impacts": 7,
+      "median_shift_ms": 0.0,
+      "max_abs_shift_ms": 0.0,
+      "annotated_clips": 2,
+      "impacts": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 11,
+        "duplicate_candidates": 0,
+        "precision": 1.0,
+        "recall": 0.3888888888888889,
+        "f1": 0.56,
+        "mae_ms": 28.57142857142874,
+        "median_abs_ms": 33.333333333333435,
+        "bias_ms": -28.57142857142874
+      },
+      "withheld_clips": []
+    },
+    "B": {
+      "scheduled_impacts": 7,
+      "verified_impacts": 7,
+      "median_shift_ms": 0.0,
+      "max_abs_shift_ms": 0.0,
+      "annotated_clips": 2,
+      "impacts": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 11,
+        "duplicate_candidates": 0,
+        "precision": 1.0,
+        "recall": 0.3888888888888889,
+        "f1": 0.56,
+        "mae_ms": 28.57142857142874,
+        "median_abs_ms": 33.333333333333435,
+        "bias_ms": -28.57142857142874
+      },
+      "withheld_clips": []
+    }
+  },
+  "duration_sec": 81.53333333333333,
+  "demo": true
+}

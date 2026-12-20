@@ -1,0 +1,17 @@
+clip_id,event_id,event_type,onset_frame_0based,onset_sec,offset_frame_0based,offset_sec,uncertain,annotation_notes
+kth11,kth11_001,clap,23,0.920000,,,0,Palms meet in front of the vest after a clear gap at 22.
+kth11,kth11_002,clap,46,1.840000,,,0,Hands form one shape at chest level and rebound at 47.
+kth11,kth11_003,clap,68,2.720000,,,0,Lower chest contact between separate hands at 67 and 69.
+kth12,kth12_001,clap,30,1.200000,,,0,The gap over the jacket zipper closes and the hands stay together.
+kth12,kth12_002,clap,62,2.480000,,,1,The hands are very close at 61. Low contrast makes the first contact hard to distinguish until 62.
+kth12,kth12_003,clap,93,3.720000,,,0,Hands meet near the zipper after a clear gap at 92.
+kth13,kth13_001,clap,21,0.840000,,,0,Two separated hands at 20 meet in front of the dark jacket.
+kth13,kth13_002,clap,55,2.200000,,,1,Lower hand edges meet at 55 but a dark seam remains between the palms at 55 and 56.
+kth13,kth13_003,clap,89,3.560000,,,0,The gap closes for one frame before the hands separate again.
+kth13,kth13_004,clap,123,4.920000,,,1,Hands appear to meet on the last frame. The clip ends before a rebound can confirm contact.
+kth14,kth14_001,clap,18,0.720000,,,1,The hands overlap in shadow. The upper hand is partly hidden and contact could be one frame later.
+kth14,kth14_002,clap,54,2.160000,,,0,A clear gap at 53 closes as the upper hand meets the lower palm.
+kth14,kth14_003,clap,93,3.720000,,,0,Separated hands at 92 overlap at 93 and remain together.
+kth16,kth16_001,clap,13,0.520000,,,0,Both hands meet in front of the jacket and stay together at 14.
+kth16,kth16_002,clap,46,1.840000,,,1,The hand edges blur together at 45. The first clear joined shape appears at 46.
+kth16,kth16_003,clap,80,3.200000,,,0,The narrow dark gap at 79 closes and hands remain together.

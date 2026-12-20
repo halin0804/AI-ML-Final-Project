@@ -1,0 +1,5 @@
+clip_id,true_label,predicted_label,confidence,correct,windows,coverage
+T01,Walking,Jumping,0.25627586245536804,0,6,0.09444444444444444
+T02,Running,Unclassified,0.0,0,0,0.0
+T04,Jumping,Unclassified,0.0,0,0,0.0
+T05,Arm_Swinging,Unclassified,0.0,0,0,0.0

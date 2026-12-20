@@ -1,0 +1,6 @@
+clip_id,true_label,predicted_label,confidence,correct,windows,coverage
+T01,Walking,Clapping,0.6384018659591675,0,29,0.24166666666666667
+T02,Running,Running,0.4816053509712219,1,17,0.3826530612244898
+T03,Clapping,Clapping,0.5323350429534912,1,140,0.9912663755458515
+T04,Jumping,Unclassified,0.0,0,0,0.0
+T05,Arm_Swinging,Clapping,0.7089806795120239,0,64,0.7122641509433962

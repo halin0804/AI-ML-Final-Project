@@ -1,0 +1,16 @@
+clip,intended_action,generator,scene,duration_s,fps,audio_tracks,before_clap,before_walking,before_running,before_landing,after_clap,after_walking,after_running,after_landing
+Walking_AI_01,Walking,Gemini,Lobby,10,24,0,0,3,0,0,0,3,0,0
+Walking_AI_02,Walking,Google Flow,Wood floor,8,24,0,0,3,0,0,0,3,0,0
+Walking_AI_03,Walking,Google Flow,Snow,8,24,0,0,3,0,0,0,3,0,0
+Running_AI_01,Running,Google Flow,Concrete,8,24,0,3,9,0,0,0,9,0,0
+Running_AI_02,Running,Google Flow,Grass,8,24,0,7,20,0,0,0,20,0,0
+Running_AI_03,Running,Google Flow,Dirt track,8,24,0,3,16,0,1,0,16,0,1
+Jumping_AI_01,Jumping,Gemini,Gym,10,24,0,0,0,0,0,0,0,0,0
+Jumping_AI_02,Jumping,Google Flow,Marble floor,8,24,0,0,0,0,4,0,0,0,4
+Jumping_AI_03,Jumping,Google Flow,Blue gym floor,8,24,0,0,1,0,0,0,1,0,0
+Clapping_AI_01,Clapping,Gemini,Studio,10,24,0,5,0,0,0,5,0,0,0
+Clapping_AI_02,Clapping,Google Flow,Teal shirt,8,24,0,1,0,0,0,1,0,0,0
+Clapping_AI_03,Clapping,Google Flow,Green shirt,8,24,0,8,0,0,0,8,0,0,0
+Arm_Swinging_AI_01,Arm_Swinging,Gemini,Windbreaker,10,24,0,0,0,0,0,0,0,0,0
+Arm_Swinging_AI_02,Arm_Swinging,Google Flow,Light shirt,8,24,0,0,0,0,0,0,0,0,0
+Arm_Swinging_AI_03,Arm_Swinging,Google Flow,Brown jacket,8,24,0,0,0,0,0,0,0,0,0

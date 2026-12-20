@@ -1,0 +1,58 @@
+{
+  "split_map": {
+    "T01": [
+      "Walking",
+      "test",
+      "self_T01"
+    ],
+    "T02": [
+      "Running",
+      "test",
+      "self_T02"
+    ],
+    "T03": [
+      "Clapping",
+      "test",
+      "self_T03"
+    ],
+    "T04": [
+      "Jumping",
+      "test",
+      "self_T04"
+    ],
+    "T05": [
+      "Arm_Swinging",
+      "test",
+      "self_T05"
+    ]
+  },
+  "identities": {
+    "T01": {
+      "video_sha256": "8c28ba3ff36d0fe4d6ad6b8efc5ffb8483d37b94c8b2dddd01ebb5eb84ef7183",
+      "pose_sha256": "da8848aa62b41f753d5707b64c70b7e54810dd0cbb4a034682bdee1108f3a6fb"
+    },
+    "T02": {
+      "video_sha256": "13f30bd8633dbec667121cc08916987163f03bdf1508c07485fd428a399308ea",
+      "pose_sha256": "f077106d63f15c361dc1887fb87c94734482445ed969cced7926116649b3e2d3"
+    },
+    "T03": {
+      "video_sha256": "85a429c310a83b8626a501dde2cfc5d19bcb0e24f873ebe25476c411ffdd66e9",
+      "pose_sha256": "3ad4428445747e433b17f12238f661f899cf4a28a8896f57be20a2535d6ee439"
+    },
+    "T04": {
+      "video_sha256": "4ec793288354fc8555ab0c726248a27aeb18c0fb09743f5325fcbecc47812d64",
+      "pose_sha256": "a496f8b985eea82930d2030f870f73e3930cf824aca20ff6b4cd59bc7f4f3cff"
+    },
+    "T05": {
+      "video_sha256": "f10cefc84dda011ce9d30d5b6f8e1ee31716c094cb5fa8d171f48eb48b602a1d",
+      "pose_sha256": "177444d5ca47e03f41c4f18a097f94818477536fea02f33f8e9f9288dc55fc8a"
+    }
+  },
+  "processed_sha256": {
+    "T01": "c5e31dfd2d58e3c3aa10eab21f398ea656cc94a3eb3bcb090a30463a43e177ab",
+    "T02": "7c4d675642b6ead616f817486369681b406cb8b7074de9f7e11695a3e2bb984b",
+    "T03": "aece3dc0f6cd6a3b027e315d9c82879cca250ef963c006af7020a32d684375a3",
+    "T04": "6c942f76c347c323d79acab9606044fb121d8e532859aeb234485cc78b7c8faf",
+    "T05": "2978849aacaca81630889fa6a8b4779268ea34a9a3a363c2c2edb0b84d497b07"
+  }
+}

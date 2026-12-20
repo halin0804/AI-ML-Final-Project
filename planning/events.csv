@@ -1,0 +1,42 @@
+clip_id,event_id,event_type,onset_frame_0based,onset_sec,offset_frame_0based,offset_sec,uncertain,annotation_notes
+kth15,1,clap,16,0.640,,,0,AI visual annotation of source frames 0-64 before inference. First clearly joined palms after approach. A thin gap is visible in frame 15. Low resolution at 25 fps limits timing precision.
+kth15,2,clap,40,1.600,,,0,AI visual annotation before inference. First joined palms after separation in frame 39. Hands separate again by frame 42. The next approach remains open at frame 64.
+kth19,1,clap,10,0.40,,,1,"AI visual annotation, prediction-blind. Hands meet under the chin. Blur makes palm contact at frame 10 versus 11 hard to resolve."
+kth19,2,clap,41,1.64,,,0,"AI visual annotation, prediction-blind. Palms converge under the chin after a visible gap at 40."
+kth19,3,clap,70,2.80,,,0,"AI visual annotation, prediction-blind. Palms join below the face after a gap at 69."
+kth20,1,clap,26,1.04,,,0,"AI visual annotation, prediction-blind. First closure after separation. Hands are already together at clip start so that partial cycle is excluded."
+kth20,2,clap,54,2.16,,,0,"AI visual annotation, prediction-blind. Hands close at waist level after a gap at 53."
+kth20,3,clap,82,3.28,,,0,"AI visual annotation, prediction-blind. Hands meet over the waist after a gap at 81."
+kth20,4,clap,113,4.52,,,0,"AI visual annotation, prediction-blind. A gap remains at 112 and closes at 113."
+kth21,1,clap,11,0.44,,,0,"AI visual annotation, prediction-blind. Palms meet in front of the chest."
+kth21,2,clap,39,1.56,,,1,"AI visual annotation, prediction-blind. Hands first overlap at 39. Palm contact may follow fingertip contact by one frame."
+kth21,3,clap,69,2.76,,,0,"AI visual annotation, prediction-blind. Hands come together at chest level after a visible gap at 68."
+kth21,4,clap,103,4.12,,,1,"AI visual annotation, prediction-blind. Hands first overlap at 103. Full palm contact may be one frame later."
+wz_lyova_pjump,1,landing,19,0.76,,,0,"AI visual annotation, prediction-blind. Both shoes reach the ground shadow after the first jump."
+wz_lyova_pjump,2,landing,36,1.44,,,0,"AI visual annotation, prediction-blind. The gap between shoes and ground closes at 36."
+wz_lyova_pjump,3,landing,53,2.12,,,0,"AI visual annotation, prediction-blind. Shoes reach the same ground level as in the prior landing and remain down at 54."
+wz_moshe_pjump,1,landing,12,0.48,,,0,"AI visual annotation, prediction-blind. Shoes meet their ground shadow after the first jump."
+wz_moshe_pjump,2,landing,28,1.12,,,0,"AI visual annotation, prediction-blind. The gap under the nearer shoe closes at 28."
+wz_moshe_pjump,3,landing,44,1.76,,,1,"AI visual annotation, prediction-blind. Soles appear to reach ground level on the final frame. No following frame confirms support."
+wz_shahar_pjump,1,landing,14,0.56,,,0,"AI visual annotation, prediction-blind. Both shoes reach their ground shadow after the first jump."
+wz_shahar_pjump,2,landing,32,1.28,,,0,"AI visual annotation, prediction-blind. The gap beneath the descending shoes closes at 32."
+wz_shahar_pjump,3,landing,49,1.96,,,0,"AI visual annotation, prediction-blind. Shoes reach ground level at 49 before the legs bend."
+T03,1,clap,11,0.36666667,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,2,clap,26,0.86666667,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,3,clap,41,1.36666667,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,4,clap,56,1.86666667,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,5,clap,71,2.36666667,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,6,clap,85,2.83333333,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,7,clap,99,3.30000000,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,8,clap,115,3.83333333,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,9,clap,129,4.30000000,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,10,clap,143,4.76666667,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,11,clap,157,5.23333333,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,12,clap,171,5.70000000,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T03,13,clap,185,6.16666667,,,0,Provisional AI frame review before predictions. First visually joined hands after separation. Motion blur limits precision.
+T04,1,landing,17,0.56666667,,,0,Provisional AI frame review before predictions. First apparent floor contact after flight. Small early hops and slippers introduce uncertainty.
+T04,2,landing,34,1.13333333,,,0,Provisional AI frame review before predictions. First apparent floor contact after flight. Small early hops and slippers introduce uncertainty.
+T04,3,landing,63,2.10000000,,,0,Provisional AI frame review before predictions. First apparent floor contact after flight. Small early hops and slippers introduce uncertainty.
+T04,4,landing,103,3.43333333,,,0,Provisional AI frame review before predictions. First apparent floor contact after flight. Small early hops and slippers introduce uncertainty.
+T04,5,landing,141,4.70000000,,,0,Provisional AI frame review before predictions. First apparent floor contact after flight. Small early hops and slippers introduce uncertainty.
+T05,1,rustle,0,0.00000000,192,6.40000000,0,Provisional AI frame review before predictions. Visible arm activity at clip start until reach toward camera. Proxy only. Left censored.

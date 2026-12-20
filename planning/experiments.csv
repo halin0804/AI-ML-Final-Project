@@ -1,0 +1,7 @@
+run,parent,diagnosis,one_change,metric,interpretation_and_next
+velocity,baseline,Two of three runs classified as walking,Add 99 standardized joint velocities,"13/15, macro F1 0.850",Neither run corrected. Test temporal processing.
+temporal,velocity,Flattening may miss a shifting gait phase,Replace MLP with a single 64-unit LSTM,"13/15, macro F1 0.850",Errors unchanged. Check counts by class.
+balanced,temporal,Only 11 running windows versus 29 walking,Use inverse class frequency for training loss,"13/15, macro F1 0.850",Still confuses the same two runs. Inspect translation in image coordinates.
+travel,baseline,Hip-centered input omits horizontal motion,Add one projected hip speed channel to the baseline,"13/15, macro F1 0.850",Same errors. Test the imbalance with this representation.
+travel_weighted,travel,Underrepresented running still loses to walking,Weight training loss by inverse class frequency,"14/15, macro F1 0.931",Recovered wz_lyova_run with no regression at seed 42. Verify across views and seeds.
+xyz_weighted,baseline,Unable to isolate the contribution of hip speed in the weighted MLP,Apply inverse-frequency loss to XYZ only,"14/15, macro F1 0.931",Same predictions as travel_weighted at seed 42. Compare both factors across seeds 42 through 46 and on new views.

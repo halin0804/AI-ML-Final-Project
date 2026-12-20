@@ -1,0 +1,53 @@
+{
+  "video_sha256": "990b462d3d62b5b3e606ad2385eb44d6444943f0bd5644aec7bc9faedbb3718c",
+  "checkpoint_sha256": "229b72968a37d968277c39424ad417b52cd9e3fcfa0f2e9d3afc8d9f8ed3f0ef",
+  "frames": 130,
+  "width": 160,
+  "height": 120,
+  "model": "MediaPipe Pose Heavy",
+  "scope": "One sequential CPU replay, excludes decoding, capture, playback and output buffers",
+  "first_frame_ms": 90.869542,
+  "elapsed_per_frame": {
+    "pose_ms": {
+      "mean": 56.436848503875964,
+      "median": 55.967375,
+      "p95": 57.3097584
+    },
+    "convert_and_forecast_ms": {
+      "mean": 0.5523401007751937,
+      "median": 0.468791,
+      "p95": 0.60025
+    },
+    "total_ms": {
+      "mean": 56.98918860465117,
+      "median": 56.495041,
+      "p95": 57.7674412
+    }
+  },
+  "alarms": [
+    {
+      "event_type": "clap",
+      "decision_sec": 0.92,
+      "predicted_sec": 1.02,
+      "score": 0.9934321045875549
+    },
+    {
+      "event_type": "clap",
+      "decision_sec": 2.12,
+      "predicted_sec": 2.22,
+      "score": 0.9932426810264587
+    },
+    {
+      "event_type": "clap",
+      "decision_sec": 3.2,
+      "predicted_sec": 3.3000000000000003,
+      "score": 0.9912256598472595
+    },
+    {
+      "event_type": "clap",
+      "decision_sec": 4.36,
+      "predicted_sec": 4.46,
+      "score": 0.9078095555305481
+    }
+  ]
+}

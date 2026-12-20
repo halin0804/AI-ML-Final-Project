@@ -1,0 +1,21 @@
+{
+  "settings": {
+    "min_prob": 0.45,
+    "max_gap_s": 0.1,
+    "clap_close": 0.55,
+    "clap_reopen": 0.9,
+    "foot_down": 0.055,
+    "foot_up": 0.14,
+    "hip_lift": 0.06,
+    "flight_s": 0.067,
+    "rustle_start": 0.32,
+    "rustle_full": 2.5,
+    "rustle_min_s": 0.1,
+    "rustle_turn_s": 0.2,
+    "clap_space": "image",
+    "clap_timing": "first",
+    "step_timing": "side_peak",
+    "landing_down": 0.1
+  },
+  "tolerance_ms": 66.66666666666667
+}

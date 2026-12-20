@@ -1,0 +1,31 @@
+{
+  "clip_id": "T02",
+  "mode": "model",
+  "pilot_action": null,
+  "run": "travel_weighted",
+  "sample_rate": 48000,
+  "duration_sec": 6.533333,
+  "settings": {
+    "min_prob": 0.45,
+    "max_gap_s": 0.1,
+    "clap_close": 0.55,
+    "clap_reopen": 0.9,
+    "foot_down": 0.055,
+    "foot_up": 0.14,
+    "hip_lift": 0.06,
+    "flight_s": 0.067,
+    "rustle_start": 0.32,
+    "rustle_full": 2.5,
+    "rustle_min_s": 0.1,
+    "rustle_turn_s": 0.2,
+    "clap_space": "image",
+    "clap_timing": "first",
+    "step_timing": "side_peak",
+    "landing_down": 0.1
+  },
+  "prediction_sha256": "59a47e69f9c60c9c6816fd4159f7437db427b0cd9aa73028b3d845c6c16f1204",
+  "pose_sha256": "7c4d675642b6ead616f817486369681b406cb8b7074de9f7e11695a3e2bb984b",
+  "sources": {},
+  "mix_gain": 1.0,
+  "seed": 42
+}

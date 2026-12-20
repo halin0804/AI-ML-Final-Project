@@ -1,0 +1,160 @@
+clip_id,event_type,onset_frame_0based,onset_sec,uncertain,annotation_notes
+kth11,clap,23,0.92,0,Palms meet in front of the vest after a clear gap at 22.
+kth11,clap,46,1.84,0,Hands form one shape at chest level and rebound at 47.
+kth11,clap,68,2.72,0,Lower chest contact between separate hands at 67 and 69.
+kth12,clap,30,1.2,0,The gap over the jacket zipper closes and the hands stay together.
+kth12,clap,62,2.48,1,The hands are very close at 61. Low contrast makes the first contact hard to distinguish until 62.
+kth12,clap,93,3.72,0,Hands meet near the zipper after a clear gap at 92.
+kth13,clap,21,0.84,0,Two separated hands at 20 meet in front of the dark jacket.
+kth13,clap,55,2.2,1,Lower hand edges meet at 55 but a dark seam remains between the palms at 55 and 56.
+kth13,clap,89,3.56,0,The gap closes for one frame before the hands separate again.
+kth13,clap,123,4.92,1,Hands appear to meet on the last frame. The clip ends before a rebound can confirm contact.
+kth14,clap,18,0.72,1,The hands overlap in shadow. The upper hand is partly hidden and contact could be one frame later.
+kth14,clap,54,2.16,0,A clear gap at 53 closes as the upper hand meets the lower palm.
+kth14,clap,93,3.72,0,Separated hands at 92 overlap at 93 and remain together.
+kth15,clap,16,0.64,0,AI visual annotation of source frames 0-64 before inference. First clearly joined palms after approach. A thin gap is visible in frame 15. Low resolution at 25 fps limits timing precision.
+kth15,clap,40,1.6,0,AI visual annotation before inference. First joined palms after separation in frame 39. Hands separate again by frame 42. The next approach remains open at frame 64.
+kth16,clap,13,0.52,0,Both hands meet in front of the jacket and stay together at 14.
+kth16,clap,46,1.84,1,The hand edges blur together at 45. The first clear joined shape appears at 46.
+kth16,clap,80,3.2,0,The narrow dark gap at 79 closes and hands remain together.
+kth19,clap,10,0.4,1,"AI visual annotation, prediction-blind. Hands meet under the chin. Blur makes palm contact at frame 10 versus 11 hard to resolve."
+kth19,clap,41,1.64,0,"AI visual annotation, prediction-blind. Palms converge under the chin after a visible gap at 40."
+kth19,clap,70,2.8,0,"AI visual annotation, prediction-blind. Palms join below the face after a gap at 69."
+kth20,clap,26,1.04,0,"AI visual annotation, prediction-blind. First closure after separation. Hands are already together at clip start so that partial cycle is excluded."
+kth20,clap,54,2.16,0,"AI visual annotation, prediction-blind. Hands close at waist level after a gap at 53."
+kth20,clap,82,3.28,0,"AI visual annotation, prediction-blind. Hands meet over the waist after a gap at 81."
+kth20,clap,113,4.52,0,"AI visual annotation, prediction-blind. A gap remains at 112 and closes at 113."
+kth21,clap,11,0.44,0,"AI visual annotation, prediction-blind. Palms meet in front of the chest."
+kth21,clap,39,1.56,1,"AI visual annotation, prediction-blind. Hands first overlap at 39. Palm contact may follow fingertip contact by one frame."
+kth21,clap,69,2.76,0,"AI visual annotation, prediction-blind. Hands come together at chest level after a visible gap at 68."
+kth21,clap,103,4.12,1,"AI visual annotation, prediction-blind. Hands first overlap at 103. Full palm contact may be one frame later."
+wz_daria_pjump,landing,13,0.52,0,Visible space under the descending shoes at 12 closes at 13.
+wz_daria_pjump,landing,29,1.16,0,The toes reach their shadow together after the gap at 28.
+wz_daria_pjump,landing,45,1.8,0,Both shoes meet the pavement before the knees bend.
+wz_daria_pjump,landing,60,2.4,0,The shoes reach the pavement and remain planted through the final frame at 61.
+wz_daria_run,step,1,0.04,0,Small gap under descending shoe at frame 0 closes
+wz_daria_run,step,9,0.36,0,Shoe meets shadow before flattening
+wz_daria_run,step,18,0.72,0,Descending sole joins shadow
+wz_daria_run,step,27,1.08,0,Leading shoe reaches pavement
+wz_daria_run,step,36,1.44,0,Sole closes gap near left edge
+wz_daria_walk,step,2,0.08,0,Opening swing slows at heel contact before foot flattens
+wz_daria_walk,step,15,0.6,0,Leading heel meets ground before toe settles
+wz_daria_walk,step,28,1.12,0,Leading heel meets ground before toe settles
+wz_daria_walk,step,40,1.6,0,Leading heel meets ground before toe settles
+wz_daria_walk,step,53,2.12,0,Leading heel meets ground before toe settles
+wz_daria_walk,step,65,2.6,0,Leading heel meets ground before toe settles
+wz_daria_walk,step,78,3.12,0,Leading heel meets ground before toe settles
+wz_denis_pjump,landing,11,0.44,0,The shoes reach the ground shadow after the descent at 10.
+wz_denis_pjump,landing,24,0.96,1,The image-left toe appears to reach the ground first. Blur makes 25 plausible.
+wz_denis_pjump,landing,38,1.52,1,The shoes meet the faint shadow but the sole edges are indistinct until 39.
+wz_denis_pjump,landing,52,2.08,0,The toes reach the shadow at 52. The stance settles in the last frame at 53.
+wz_denis_run,step,6,0.24,0,Light sole settles against shadow after blurred approach
+wz_denis_run,step,14,0.56,0,Leading shoe meets shadow
+wz_denis_run,step,24,0.96,0,Light sole reaches pavement
+wz_denis_run,step,33,1.32,0,Leading shoe reaches shadow
+wz_denis_walk,step,12,0.48,0,Leading heel meets ground before toe settles
+wz_denis_walk,step,26,1.04,0,Leading heel meets ground before toe settles
+wz_denis_walk,step,38,1.52,0,Leading heel meets ground before toe settles
+wz_denis_walk,step,52,2.08,0,Leading heel meets ground before toe settles
+wz_denis_walk,step,64,2.56,0,Leading heel meets ground before toe settles
+wz_eli_pjump,landing,17,0.68,0,Both feet descend from a clear gap at 16 into contact.
+wz_eli_pjump,landing,35,1.4,0,The outward-pointing toes reach the pavement before the feet flatten.
+wz_eli_run,step,9,0.36,0,Heel reaches shadow with toe still raised
+wz_eli_run,step,21,0.84,0,Heel meets pavement
+wz_eli_run,step,32,1.28,0,Heel meets shadow before sole flattens
+wz_eli_run,step,44,1.76,0,Heel reaches shadow near left edge
+wz_eli_run,step,58,2.32,0,Replay of frame 44 after cut
+wz_eli_walk,step,8,0.32,0,Leading heel meets ground before toe settles
+wz_eli_walk,step,22,0.88,0,Leading heel meets ground before toe settles
+wz_eli_walk,step,36,1.44,0,Leading heel meets ground before toe settles
+wz_eli_walk,step,50,2.0,0,Leading heel meets ground before toe settles
+wz_eli_walk,step,64,2.56,0,Leading heel meets ground before toe settles
+wz_eli_walk,step,77,3.08,0,Visible heel strike repeated after cut. Exclude from training
+wz_ido_pjump,landing,5,0.2,1,The clip starts in flight. The image-left shoe appears to touch first and both feet settle by 6.
+wz_ido_pjump,landing,24,0.96,1,The white soles approach the shadow at 24. Motion blur makes contact at 25 plausible.
+wz_ido_pjump,landing,43,1.72,0,The image-left shoe meets the shadow first and the other foot follows.
+wz_ido_run,step,9,0.36,0,Heel meets shadow with sole tilted
+wz_ido_run,step,20,0.8,0,Heel touches before toe comes down
+wz_ido_run,step,30,1.2,0,Heel reaches shadow below light sole
+wz_ido_walk,step,1,0.04,0,Heel descends from first frame before sole flattens
+wz_ido_walk,step,15,0.6,0,Leading heel meets ground before toe settles
+wz_ido_walk,step,29,1.16,0,Leading heel meets ground before toe settles
+wz_ido_walk,step,42,1.68,1,Last frame only. Heel appears to reach ground but support cannot be confirmed
+wz_ira_pjump,landing,6,0.24,0,After a short visible lift the shoe tips meet the ground and stay there.
+wz_ira_pjump,landing,20,0.8,0,The gap above the shadow closes before the trouser cuffs settle.
+wz_ira_pjump,landing,33,1.32,0,The shoe tips reach the ground after the gap at 32.
+wz_ira_pjump,landing,46,1.84,1,Small clearance and blurred toes make 45 and 46 difficult to separate.
+wz_ira_pjump,landing,60,2.4,0,The image-left foot reaches the ground first.
+wz_ira_pjump,landing,75,3.0,0,The toes reach the shadow after the gap at 74.
+wz_ira_pjump,landing,90,3.6,1,The shadow partly obscures the shoe tips at 89. Both feet appear planted at 90.
+wz_ira_pjump,landing,104,4.16,0,The image-left shoe meets the ground as the other shoe descends.
+wz_ira_pjump,landing,119,4.76,0,The gap closes beneath both feet before the final standing pose.
+wz_ira_run,step,4,0.16,0,Red shoe meets shadow after entering from right
+wz_ira_run,step,14,0.56,0,Heel descends as toe tilts up
+wz_ira_run,step,24,0.96,0,Shoe merges with shadow
+wz_ira_run,step,34,1.36,0,Heel reaches pavement
+wz_ira_run,step,44,1.76,0,Sole reaches shadow
+wz_ira_run,step,54,2.16,0,Shoe reaches pavement just inside left boundary
+wz_ira_walk,step,8,0.32,0,Heel reaches ground under trouser cuff with toe still raised
+wz_ira_walk,step,22,0.88,0,Heel reaches ground under trouser cuff with toe still raised
+wz_ira_walk,step,36,1.44,0,Heel reaches ground under trouser cuff with toe still raised
+wz_ira_walk,step,51,2.04,0,Heel reaches ground under trouser cuff with toe still raised
+wz_ira_walk,step,66,2.64,0,Heel reaches ground under trouser cuff with toe still raised
+wz_ira_walk,step,80,3.2,0,Heel reaches ground under trouser cuff with toe still raised
+wz_lena_pjump,landing,11,0.44,0,Both shoes meet the shadow after the small gap at 10.
+wz_lena_pjump,landing,26,1.04,1,The image-left toe appears to touch first. Blur makes 27 plausible.
+wz_lena_pjump,landing,42,1.68,0,The lower shoe on the image left reaches the pavement ahead of the other shoe.
+wz_lena_run1,step,1,0.04,0,Opening heel gap closes with toe still raised
+wz_lena_run1,step,9,0.36,0,Heel meets shadow with toe high
+wz_lena_run1,step,20,0.8,0,Heel reaches shadow before full support
+wz_lena_run1,step,35,1.4,0,Replay of frame 20 after cut
+wz_lena_run1,step,44,1.76,1,Possible heel contact cropped at right edge after replay
+wz_lena_walk1,step,9,0.36,0,Leading heel meets ground before toe settles
+wz_lena_walk1,step,23,0.92,0,Leading heel meets ground before toe settles
+wz_lena_walk1,step,37,1.48,0,Leading heel meets ground before toe settles
+wz_lena_walk1,step,50,2.0,0,Leading heel meets ground before toe settles
+wz_lena_walk1,step,64,2.56,0,Leading heel meets ground before toe settles
+wz_lena_walk1,step,83,3.32,0,Visible heel strike repeated after cut. Exclude from training
+wz_lena_walk1,step,97,3.88,0,Visible heel strike repeated after cut. Exclude from training
+wz_lyova_pjump,landing,19,0.76,0,"AI visual annotation, prediction-blind. Both shoes reach the ground shadow after the first jump."
+wz_lyova_pjump,landing,36,1.44,0,"AI visual annotation, prediction-blind. The gap between shoes and ground closes at 36."
+wz_lyova_pjump,landing,53,2.12,0,"AI visual annotation, prediction-blind. Shoes reach the same ground level as in the prior landing and remain down at 54."
+wz_lyova_run,step,1,0.04,0,Leading shoe drops from swing at 0 and settles by 2
+wz_lyova_run,step,11,0.44,0,Heel meets pavement before sole settles
+wz_lyova_run,step,21,0.84,0,Heel meets pavement before sole settles
+wz_lyova_run,step,32,1.28,0,Heel meets pavement before sole settles
+wz_lyova_walk,step,1,0.04,1,Opening heel may already touch at frame 0
+wz_lyova_walk,step,14,0.56,0,Heel meets pavement before sole settles
+wz_lyova_walk,step,27,1.08,0,Heel meets pavement before sole settles
+wz_lyova_walk,step,40,1.6,0,Heel meets pavement before sole settles
+wz_moshe_pjump,landing,12,0.48,0,"AI visual annotation, prediction-blind. Shoes meet their ground shadow after the first jump."
+wz_moshe_pjump,landing,28,1.12,0,"AI visual annotation, prediction-blind. The gap under the nearer shoe closes at 28."
+wz_moshe_pjump,landing,44,1.76,1,"AI visual annotation, prediction-blind. Soles appear to reach ground level on the final frame. No following frame confirms support."
+wz_moshe_run,step,8,0.32,0,Heel meets pavement before sole settles
+wz_moshe_run,step,18,0.72,0,Heel meets pavement before sole settles
+wz_moshe_run,step,27,1.08,0,Heel meets pavement before sole settles
+wz_moshe_run,step,37,1.48,0,Heel meets pavement before sole settles
+wz_moshe_run,step,49,1.96,0,Visible heel contact in replayed footage after cut
+wz_moshe_walk,step,8,0.32,0,Heel meets pavement before sole settles
+wz_moshe_walk,step,21,0.84,0,Heel meets pavement before sole settles
+wz_moshe_walk,step,34,1.36,0,Heel meets pavement before sole settles
+wz_moshe_walk,step,47,1.88,0,Heel meets pavement before sole settles
+wz_moshe_walk,step,60,2.4,0,Heel meets pavement before sole settles
+wz_moshe_walk,step,73,2.92,0,Heel meets pavement before sole settles
+wz_moshe_walk,step,90,3.6,0,Visible heel contact in replayed footage after cut
+wz_shahar_pjump,landing,14,0.56,0,"AI visual annotation, prediction-blind. Both shoes reach their ground shadow after the first jump."
+wz_shahar_pjump,landing,32,1.28,0,"AI visual annotation, prediction-blind. The gap beneath the descending shoes closes at 32."
+wz_shahar_pjump,landing,49,1.96,0,"AI visual annotation, prediction-blind. Shoes reach ground level at 49 before the legs bend."
+wz_shahar_run,step,6,0.24,0,Heel meets pavement before sole settles
+wz_shahar_run,step,17,0.68,0,Heel meets pavement before sole settles
+wz_shahar_run,step,28,1.12,0,Heel meets pavement before sole settles
+wz_shahar_run,step,38,1.52,0,Heel meets pavement before sole settles
+wz_shahar_run,step,49,1.96,0,Visible heel contact in replayed footage after cut
+wz_shahar_walk,step,5,0.2,0,Heel meets pavement before sole settles
+wz_shahar_walk,step,19,0.76,0,Heel meets pavement before sole settles
+wz_shahar_walk,step,33,1.32,0,Heel meets pavement before sole settles
+wz_shahar_walk,step,47,1.88,0,Heel meets pavement before sole settles
+wz_shahar_walk,step,60,2.4,0,Heel meets pavement before sole settles
+wz_shahar_walk,step,74,2.96,0,Heel meets pavement before sole settles
+wz_shahar_walk,step,96,3.84,0,Visible heel contact in replayed footage after cut
+wz_shahar_walk,step,110,4.4,1,Partial heel at right edge. Sole cropped

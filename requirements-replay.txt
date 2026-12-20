@@ -1,0 +1,7 @@
+# Tested on macOS arm64, CPython 3.11. FFmpeg + ffprobe are separate system tools.
+numpy==1.26.4
+scipy==1.17.1
+opencv-contrib-python==4.11.0.86
+matplotlib==3.11.2
+torch==2.15.0
+pillow==13.0.0
