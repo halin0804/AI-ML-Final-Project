@@ -2,6 +2,26 @@
 
 A PyTorch classifier chooses an action from a sequence of MediaPipe poses. Separate contact rules schedule discrete impacts and continuous cloth sounds at the source frame timestamps. This project includes the five-action course experiment, an exploratory tracking replay and a separate live instrument.
 
+## Try Live Foley
+
+[Download the project](https://github.com/halin0804/AI-ML-Final-Project/archive/refs/heads/main.zip) and extract it first. Use Python 3.11. The launcher asks before downloading missing dependencies into a local `.venv`. Keep the folder together so it can load the supplied models and poses.
+
+- **macOS** — Open [Run_Foley.command](Run_Foley.command) in the extracted folder. You can also run `zsh Run_Foley.command` from Terminal.
+- **Windows** — Open [Run_Foley.bat](Run_Foley.bat) with the Python launcher installed, or run `py -3.11 run_foley.py`.
+- **Linux** — Run `python3.11 run_foley.py` from the project root. Interactive playback needs a desktop, speakers and PortAudio.
+
+| Menu | What happens | Command with the environment active |
+|---|---|---|
+| **1** | Watch the T03 clap skeleton and hear synthesized sound. No camera needed. | `python run_foley.py replay` |
+| **2** | Track a person with MediaPipe and synthesize Foley through the speakers. | `python run_foley.py camera` |
+| **3** | Run the controller without a camera, display or speakers. Check the WAV and CSV in `private/`. | `python run_foley.py export` |
+
+Start with **1**. For **2**, allow camera access, step back until both shoes and the floor are visible, and clap once with hands initially apart. The camera runs locally. The program does not record audio or save camera frames. Click the preview window before using the keyboard. Press **Q** to exit, **M** to mute and **F** to toggle forecasting. Press **0** for automatic sound selection or **1–5** for clap, walk, run, landing and cloth.
+
+The included T03 example uses 229 saved frames. In my offline check, the live controller generated 13 clap triggers and an 8.05-second WAV including the decay tail. This is a later prototype on one known clip. The original classifier-gated evaluation below still counts seven matched claps. Physical camera-to-speaker latency remains unmeasured.
+
+For a different camera, run `python run_foley.py camera --camera-index 1`. If the audio device is unavailable, use **3** or select an output with `--device INDEX`. Camera mode needs MediaPipe. Options **1** and **3** can run from the saved poses without it. FFmpeg is only required for video decoding and rendering. See [installation](#installation) for the full research environment and [Live Foley](#live-foley) for lower-level controls.
+
 ## Results
 
 The course comparison counts each video once. Macro F1 averages all five action classes. No valid window means **Unclassified**, which counts as an error.
